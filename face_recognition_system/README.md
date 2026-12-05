@@ -76,5 +76,12 @@ Saved path default: `/content/drive/MyDrive/face_recognition_system.pkl`
 * **Feature Vector Output**: 1280-dimensional dense arrays per face image.
 * **Visual Diagnostics**: An interactive plot showing test predictions, true label matches, bounding boxes drawn around detected faces, and confidence metrics.
 
+## Accuracy of model using different datasets
+* **fetch_lfw_people of sklearn.datasets:** 0.00%
+* **Kaggle LFW - People (Face Recognition):** 20.00%
+
+
+
 ### Screenshot
-![alt text](<FRS_Screenshot.png>)
+![alt text](<FRS_Screenshot-1.png>)
+![alt text](<FRS_Screenshot-2.png>)
