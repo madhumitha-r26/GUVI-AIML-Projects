@@ -46,12 +46,8 @@ Several regression algorithms were trained and evaluated on the test set:
 | Model | RMSE | $R^2$ Score |
 | :--- | :--- | :--- |
 | **RandomForestRegressor** | ~210,981 | ~93.59% |
-| **ExtraTreesRegressor** | ~215,498 | ~93.31% |
-| **DecisionTreeRegressor** | ~348,231 | ~82.53% |
 | **LinearRegression** | ~467,543 | ~68.51% |
-| **Ridge** | ~467,539 | ~68.51% |
-| **Lasso** | ~467,542 | ~68.51% |
-| **SVR** | ~860,776 | -6.74% |
+
 
 ---
 
@@ -67,11 +63,6 @@ Hyperparameter tuning was performed on the **RandomForestRegressor** using `Rand
 ## 💾 Saved Artifacts
 All trained model files are saved as pickles:
 - `LinearRegression_model.pkl`
-- `Ridge_model.pkl`
-- `Lasso_model.pkl`
-- `SVR_model.pkl`
-- `DecisionTreeRegressor_model.pkl`
-- `ExtraTreesRegressor_model.pkl`
 - `RandomForestRegressor_model.pkl`
 - `best_model.pkl` (The tuned RandomForest model)
 
