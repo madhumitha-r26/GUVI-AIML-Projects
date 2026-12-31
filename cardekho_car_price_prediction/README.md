@@ -2,15 +2,6 @@
 
 This project focuses on predicting the selling price of used cars based on various features such as vehicle age, kilometers driven, mileage, engine capacity, power, fuel type, transmission type, and seller type using the CarDekho dataset.
 
-## 📋 Table of Contents
-- [Dataset Information](#dataset-information)
-- [Exploratory Data Analysis (EDA)](#exploratory-data-analysis-eda)
-- [Feature Engineering & Preprocessing](#feature-engineering--preprocessing)
-- [Model Development & Evaluation](#model-development--evaluation)
-- [Hyperparameter Tuning](#hyperparameter-tuning)
-- [Inference](#inference)
-- [Saved Artifacts](#saved-artifacts)
-
 ---
 
 ## 📊 Dataset Information
