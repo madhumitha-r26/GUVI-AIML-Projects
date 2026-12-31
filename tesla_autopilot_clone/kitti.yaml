@@ -1,0 +1,12 @@
+path: /kaggle/working/kitti_dataset
+train: images/train
+val: images/val
+names:
+  0: Car
+  1: Pedestrian
+  2: Van
+  3: Cyclist
+  4: Truck
+  5: Misc
+  6: Tram
+  7: Person_sitting
